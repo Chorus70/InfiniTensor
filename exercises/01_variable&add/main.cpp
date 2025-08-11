@@ -5,6 +5,10 @@
 int main(int argc, char **argv) {
     // TODO: 补全变量定义并打印加法运算
     // x ?
+    int x = 1; // 默认值为1
+    if (argc > 1) {
+        x = atoi(argv[1]); // 从命令行参数获取整数
+    }
     std::cout << x << " + " << x << " = " << x + x << std::endl;
     return 0;
 }
